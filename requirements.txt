@@ -1,0 +1,23 @@
+# Sistema Centralizado de Gestão de Ordens de Serviço — SLC Comércio de Produtos e Serviços Ltda
+# Versão Cloud-Ready (Streamlit Community Cloud + Neon PostgreSQL + fallback SQLite local)
+
+# Frontend Web e Visualização
+streamlit>=1.35.0,<2.0.0
+streamlit-option-menu>=0.3.12,<1.0.0
+plotly>=5.22.0,<6.0.0
+
+# Banco de Dados e ORM (SQLite local + PostgreSQL/Neon na nuvem)
+SQLAlchemy>=2.0.30,<2.1.0
+psycopg[binary]>=3.2.0,<4.0.0
+
+# Background Workers (execução local; na nuvem use run_bots.py via GitHub Actions)
+APScheduler>=3.10.4,<4.0.0
+
+# Manipulação de Dados e Exportação Excel (.xlsx)
+pandas>=2.2.0,<3.0.0
+openpyxl>=3.1.2,<4.0.0
+
+# Integração Google Calendar / Drive API (opcional — opera em Sandbox/Mock sem credenciais)
+google-api-python-client>=2.130.0,<3.0.0
+google-auth>=2.29.0,<3.0.0
+google-auth-oauthlib>=1.2.0,<2.0.0
